@@ -18,25 +18,6 @@ body {
   scroll-behavior: smooth;
 }
 
-.features{
-padding: 10px;
-}
-
-.icon {
-  display: flex;
-  flex-direction: row-reverse;
-  flex-wrap: nowrap;
-  align-items: center;
-  margin-right: 50px;
-  margin-top: -60px;
-}
-.hicon {
-  font-size: 30px;
-  margin: 8px;
-  background-color: transparent;
-  border: none;
-}
-
 .logo {
     position: relative;
     display: block;
@@ -45,53 +26,19 @@ padding: 10px;
     border-color: white;
 }
 
-navbar {
-  overflow: hidden;
-  background-color: #e9e9e9;
-  margin: 0px 30px 50px 30px;
+/* Style the navbar */
+#navbar {
+display: flex;
+width: 900 px;
+justify-content: flex-end;
+align-items: center;
+gap: 200px;
+
+border-radius: 64 px;
+background: var(--navbar, rgba(35, 88, 101, 0.20));
+box-shadow: 0 0 6px -16px rgba(0, 0, 0, 0.25);
 }
 
-
-navbar a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-  font-size: 20px;
-}
-navbar a.left-nav {
-  margin-left: 30px;
-}
-navbar a.support {
-  float: right;
-}
-
-
-navbar a:hover {
-  background-color: white;
-  color: black;
-  text-decoration: underline;
-}
-
-
-navbar a.active {
-  color: black;
-}
-
-
-navbar input[type=text] {
-  float: right;
-  padding: 6px;
-  border: none;
-  margin-top: 8px;
-  margin-right: 55px;
-  font-size: 18px;
-  border-radius: 10px;
-  border-color:grey;
-  border: solid;
-}
 
 
 @media screen and (max-width: 600px) {
@@ -308,9 +255,6 @@ padding: 20px;
 font-size: 20px;
 text-align: center;
 
-}
-
-#underbud{
   font-size: 20px;
   padding: 10px;
 }
@@ -363,5 +307,3 @@ top: 50%;
 text-orientation: mixed;
 writing-mode: vertical-rl;
 }
-
-
