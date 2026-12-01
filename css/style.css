@@ -118,12 +118,12 @@ font-size: 1.1rem;
 
 .features{
   position: relative;
-  max-width: 900px;
+  max-width: 1200px;
   margin: 80px auto;
   padding: 40px 20px;
   border-radius: 20px;
 
-  background: url('img/cykel.png') center/cover no-repeat;
+  background: url('../img/cykel.png') center/cover no-repeat;
   
   display: flex;
   justify-content: center;
@@ -190,44 +190,71 @@ font-size: 1.1rem;
   z-index: 1000;
 }
 
+
+
+
+/* Her positoneres feuture-cards på skærmen så de ligger som i Figma*/
+
 .balance-card {
   position: relative;
+  z-index: 900;
   left: 98px;
   top: 176px;
 }
 
 .cykling-card {
   position: relative;
+  z-index: 900;
   left: 396px;
   top: -116px;
 }
 
 .badges-card {
   position: relative;
+  z-index: 900;
   left: 868px;
   top: -287px;
 }
 
 .steps-card {
   position: relative;
+  z-index: 900;
   left: 1229px;
   top: -600px;
 }
 
 .maal-card {
   position: relative;
+  z-index: 900;
   left: 261px;
   top: -900px;
 }
 
 .run-card {
   position: relative;
-  left: 623px;
+  z-index: 900;
+  left: 650px;
   top: -570px;
 }
 
 .pulseinterval-card {
   position: relative;
+  z-index: 900;
   left: 1052px;
   top: -400px;
+}
+
+.watch{
+  position: relative;
+  z-index:800;
+  width: 13.5%;
+  left: 38%;
+  top: -1335px;
+}
+
+.arm{
+  position: relative;
+  width: 100%;
+  left: 0%;
+  top: -1750px;
 }
