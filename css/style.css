@@ -260,6 +260,13 @@ font-size: 1.1rem;
   top: -1750px;
 }
 
+.product {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;hvordan bytter jeg side på de her to?
+  
+}
+
 /* Slideshow container */
 .slideshow-container {
   display:flex;
@@ -274,4 +281,12 @@ font-size: 1.1rem;
 .slide-graphite-black{
   flex-shrink: 0;
   object-fit:cover;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #fff;
+  font-size: 12px;
 }
