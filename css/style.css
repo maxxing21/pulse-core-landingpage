@@ -189,3 +189,45 @@ font-size: 1.1rem;
   right: 16px; 
   z-index: 1000;
 }
+
+.balance-card {
+  position: relative;
+  left: 98px;
+  top: 176px;
+}
+
+.cykling-card {
+  position: relative;
+  left: 396px;
+  top: -116px;
+}
+
+.badges-card {
+  position: relative;
+  left: 868px;
+  top: -287px;
+}
+
+.steps-card {
+  position: relative;
+  left: 1229px;
+  top: -600px;
+}
+
+.maal-card {
+  position: relative;
+  left: 261px;
+  top: -900px;
+}
+
+.run-card {
+  position: relative;
+  left: 623px;
+  top: -570px;
+}
+
+.pulseinterval-card {
+  position: relative;
+  left: 1052px;
+  top: -400px;
+}
