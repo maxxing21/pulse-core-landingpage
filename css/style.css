@@ -259,3 +259,19 @@ font-size: 1.1rem;
   left: 0%;
   top: -1750px;
 }
+
+/* Slideshow container */
+.slideshow-container {
+  display:flex;
+  margin-left:4px;
+  gap: 4px;
+  width: 884px;
+  overflow-x: auto;
+  border-radius: 16px;
+  top: -1500px;
+}
+
+.slide-graphite-black{
+  flex-shrink: 0;
+  object-fit:cover;
+}
