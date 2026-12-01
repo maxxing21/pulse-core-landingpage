@@ -77,4 +77,40 @@ i navbaren på en linje og med afstand mellem dem*/
     border-radius: 24px;
     background: #FFA306;
     box-shadow: 0 3px 5.6px 0 whitesmoke;
-      }
+    }
+
+.reviews {
+  position: absolute;      /* ligger ovenpå billedet */
+  left: 50%;
+  bottom: -60px;           /* negativ værdi = stikker ud under billedet */
+  transform: translateX(-50%);
+  width: 95%;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  padding: 12px;
+
+  /* glas-effekten */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 24px;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  padding: 14px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.stars  { color: #4cc38a; 
+font-size: 1.1rem;
+}
+.author { font-weight: 900; font-size: 12px; }
