@@ -61,6 +61,8 @@ i navbaren på en linje og med afstand mellem dem*/
     gap: 16px;
   }
 
+
+
   .main-cta {
     position: absolute;
     bottom: 20%;
@@ -78,6 +80,8 @@ i navbaren på en linje og med afstand mellem dem*/
     background: #FFA306;
     box-shadow: 0 3px 5.6px 0 whitesmoke;
     }
+
+
 
 .reviews {
   position: absolute;      /* ligger ovenpå billedet */
@@ -114,6 +118,8 @@ i navbaren på en linje og med afstand mellem dem*/
 font-size: 1.1rem;
 }
 .author { font-weight: 900; font-size: 12px; }
+
+
 
 
 .features{
@@ -190,7 +196,6 @@ font-size: 1.1rem;
   right: 16px; 
   z-index: 1000;
 }
-
 
 
 
@@ -307,7 +312,7 @@ font-size: 1.1rem;
   font-weight: 700;
 }
 
-.specs-list {
+.product-specs {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.25);

@@ -1,4 +1,42 @@
 "use strict";
 
-conosle.log("javascript.js is connected");
+console.log("javascript.js is connected");
+
+const watches = [
+    {
+        name:"Graphite Black",
+        price:"1.299 kr.",
+        motivation:"Daglige mål dag for dag og kan opsummeres som ugentlig overblik over proces",
+        heartrate:"Pulszoner under hård træning",
+        sleep:"Ud fra søvkvalitet rådgive hvornår på dagen, man er emst effektiv",
+        battery: "10 dages batteritid, oplade ved USB-C dock",
+        waterproof:"5 ATM, bedst til regn, bad og svømning",
+        bluetooth:"Bluetooth 5.3",
+        material:"Sort aluminumsskive m. udskiftelig sort silkone rem"
+    },
+
+    {
+        name:"Forest Green",
+        price:"1.299 kr.",
+        motivation:"Ugentlig mål og udfordringer for at vedligeholde motivationen",
+        heartrate:"Fokus på puls under løft, omgange og pauser",
+        sleep:"Restitution kontra træning i et uge overblik",
+        battery: "10 dages batteritid, oplade ved USB-C dock",
+        waterproof:"5 ATM, bedst til vandsport, bad og svømning",
+        bluetooth:"Bluetooth 5.3",
+        material:"Grøn aluminumsskive m. udskiftelig grøn silkone rem"
+    },
+
+    {
+        name:"Titanium Grey",
+        price:"1.299 kr.",
+        motivation:"Fokus på daglige vaner, reminders til søvn, og reminder til daglig aktivitet",
+        heartrate:"Hvilepuls, og nok restitution til næste træning",
+        sleep:"Søvnkvalitet og reminder til hvornår man bør slappe af",
+        battery: "10 dages batteritid, oplade ved USB-C dock",
+        waterproof:"5 ATM, bedst til svømning, vandsport og dykning",
+        bluetooth:"Bluetooth 5.3",
+        material:"Grå aluminumsskive m. udskiftelig grå silkone rem"
+    },
+];
 
