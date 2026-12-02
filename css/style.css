@@ -335,6 +335,8 @@ font-size: 1.1rem;
 .color-buttons {
   display: flex;
   align-items: center;
+  margin-top: 24px;
+  justify-content: center;
   gap: 18px;
 }
 
