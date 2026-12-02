@@ -195,76 +195,81 @@ font-size: 1.1rem;
 
 
 /* Her positoneres feuture-cards på skærmen så de ligger som i Figma*/
+.showcase {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
 
 .balance-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
-  left: 98px;
-  top: 176px;
+  left: 60px;
+  top: 150px;
 }
 
 .cykling-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
-  left: 396px;
-  top: -116px;
+  left: 350px;
+  top: 30px;
 }
 
 .badges-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
   left: 868px;
-  top: -287px;
+  top: 150px;
 }
 
 .steps-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
   left: 1229px;
-  top: -600px;
+  top: 80px;
 }
 
 .maal-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
   left: 261px;
-  top: -900px;
+  top: 410px;
 }
 
 .run-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
-  left: 650px;
-  top: -570px;
+  left: 620px;
+  top: 540px;
 }
 
 .pulseinterval-card {
-  position: relative;
+  position: absolute;
   z-index: 900;
   left: 1052px;
-  top: -400px;
+  top: 470px;
 }
 
 .watch{
-  position: relative;
+  position: absolute;
   z-index:800;
   width: 13.5%;
   left: 38%;
-  top: -1335px;
+  top: 177px;
 }
 
 .arm{
-  position: relative;
+  position: absolute;
   width: 100%;
   left: 0%;
-  top: -1750px;
+  top: 80px;
 }
 
 .product {
   display: flex;
   align-items: flex-start;
-  gap: 40px;hvordan bytter jeg side på de her to?
-  
+  gap: 40px;
+
 }
 
 /* Slideshow container */
