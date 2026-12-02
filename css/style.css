@@ -320,7 +320,7 @@ font-size: 1.1rem;
   font-weight: 600;
 }
 
-.koeb-btn{
+.product-cta{
   background: #FFA306;
   color: #ffffff;
   display: inline-flex;
@@ -330,4 +330,31 @@ font-size: 1.1rem;
   justify-content: center;
   font-size: 24px;
   font-weight: 600;
+}
+
+.color-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.color-btn-black-active {
+  width: 96px;
+  height: 85px;
+  border-radius: 16px;
+  background: #1D1E1E;
+}
+
+.color-btn-green {
+  width: 96px;
+  height: 85px;
+  border-radius: 16px;
+  background: #2A411C;
+}
+
+.color-btn-grey {
+  width: 96px;
+  height: 85px;
+  border-radius: 16px;
+  background: #383D41;
 }
