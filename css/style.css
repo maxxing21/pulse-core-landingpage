@@ -206,6 +206,7 @@ font-size: 1.1rem;
   z-index: 900;
   left: 60px;
   top: 150px;
+  cursor: pointer;
 }
 
 .cykling-card {
@@ -220,6 +221,7 @@ font-size: 1.1rem;
   z-index: 900;
   left: 868px;
   top: 150px;
+  cursor: pointer;
 }
 
 .steps-card {
@@ -269,7 +271,7 @@ font-size: 1.1rem;
   display: flex;
   align-items: flex-start;
   gap: 40px;
-
+  margin-bottom: 192px;
 }
 
 /* Slideshow container */
@@ -345,6 +347,7 @@ font-size: 1.1rem;
   height: 85px;
   border-radius: 16px;
   background: #1D1E1E;
+  cursor: pointer;
 }
 
 .color-btn-green {
@@ -352,6 +355,7 @@ font-size: 1.1rem;
   height: 85px;
   border-radius: 16px;
   background: #2A411C;
+  cursor: pointer;
 }
 
 .color-btn-grey {
@@ -359,4 +363,99 @@ font-size: 1.1rem;
   height: 85px;
   border-radius: 16px;
   background: #383D41;
+  cursor: pointer;
+}
+ 
+#footer {
+  display: flex;
+  flex-direction:column;
+  align-items:center;
+
+  margin: 0 24px;
+  padding: 40px 20px 24px;
+  color: #ffffff;
+
+  background-color: #394243;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: none;
+  border-radius: 40px 40px 0 0;
+}
+
+.tilmeld{
+  font-size: 24px;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+#email,
+.newsletter-submit {
+  height: 56px;
+  width: 328px;
+
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  background: #7A7A7A;
+}
+
+#email {
+  width: 359px;
+  font-size: 18px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.newsletter-submit{
+  height: 56px;
+  width: 64px;
+  align-items: center;
+  gap: 10px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.newsletter-note{
+  font-size: 18px;
+  margin: 8px 0 16px 0;
+}
+
+.copyright{
+  margin: 16px 0 8px 0;
+}
+
+.footer-action{
+  display:flex;
+  flex-wrap: wrap;
+  gap:8px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-button{
+  background: #7C94A6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.social-media-icons{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 16px;
+  cursor: pointer
 }
