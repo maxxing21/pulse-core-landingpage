@@ -4,7 +4,7 @@ console.log("javascript.js is connected");
 
 const watches = [
     {
-        name:"Graphite Black",
+        name:"Graphite",
         price:"1.299 kr.",
         motivation:"Daglige mål dag for dag og kan opsummeres som ugentlig overblik over proces",
         heartrate:"Pulszoner under hård træning",
@@ -40,3 +40,15 @@ const watches = [
     },
 ];
 
+//Finder HTML-elementerne//
+const currentWatch = watches[0];
+
+const productTitle = document.querySelector(".product-title");
+const productPrice = document.querySelector(".product-price");
+
+productTitle.innerHTML = currentWatch.name;
+productPrice.innerHTML = currentWatch.price;
+
+console.log(productTitle);
+console.log(productPrice);
+console.log(currentWatch);
