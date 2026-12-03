@@ -155,25 +155,28 @@
             
             <img class="slide-graphite-black" src="img/7-graphite-black.png">
         </div>
+    </div>    
 
 
         <div class ="product-info">
             <h1 class="product-title"></h1>
             <h2 class="product-price"></h2>
         
-            <div class="product-description">
+            <div class="product-specs-box">
+                <div class="product-specs-wrapper">
                 <!--De første 3 egenskaber i Array-listen-->
                 <dl class="product-specs"></dl>
 
+                <!--De sidste 4 egenskaber i Array-listen-->
+                <dl class="product-specs-extra" hidden></dl>
+                </div>
+            </div>
                 <!--Pil til at vise de sidste 4 egenskaber i Array-listen-->
                 <button class="product-specs-toggle" aria-label="Vis produkt specifikationer">
                     <img src="img/specs-icon.svg" alt="Vis specifikationer">
                 </button>
-
-                <!--De sidste 4 egenskaber i Array-listen-->
-                <dl class="product-specs-extra" hidden></dl>
-            </div>
-
+                
+                <a href="#" class="product-cta">Køb nu</a>
         </div>
 
 </section>

@@ -8,7 +8,7 @@ const watches = [
         price:"1.299 kr.",
         motivation:"Daglige mål dag for dag og kan opsummeres som ugentlig overblik over proces",
         heartrate:"Pulszoner under hård træning",
-        sleep:"Ud fra søvkvalitet rådgive hvornår på dagen, man er emst effektiv",
+        sleep:"Ud fra søvnkvalitet rådgive hvornår på dagen, man er mest effektiv",
         battery: "10 dages batteritid, oplade ved USB-C dock",
         waterproof:"5 ATM, bedst til regn, bad og svømning",
         bluetooth:"Bluetooth 5.3",
@@ -79,3 +79,13 @@ productSpecsExtra.innerHTML = `
     <dt>Materiale</dt>
     <dd>${currentWatch.material}</dd>
 `;
+
+
+const specsToggle = document.querySelector(".product-specs-toggle");
+specsToggle.addEventListener("click", function() {
+    if (productSpecsExtra.hidden === true){
+        productSpecsExtra.hidden = false;
+    } else {
+        productSpecsExtra.hidden = true;
+    }
+});
