@@ -4,7 +4,7 @@ console.log("javascript.js is connected");
 
 const watches = [
     {
-        name:"Graphite",
+        name:"Graphite Black",
         price:"1.299 kr.",
         motivation:"Daglige mål dag for dag og kan opsummeres som ugentlig overblik over proces",
         heartrate:"Pulszoner under hård træning",
@@ -52,3 +52,30 @@ productPrice.innerHTML = currentWatch.price;
 console.log(productTitle);
 console.log(productPrice);
 console.log(currentWatch);
+
+const productSpecs = document.querySelector(".product-specs");
+productSpecs.innerHTML = `
+    <dt>Motivation</dt>
+    <dd>${currentWatch.motivation}</dd>
+
+    <dt>Puls</dt>
+    <dd>${currentWatch.heartrate}</dd>
+
+    <dt>Søvnkvalitet</dt>
+    <dd>${currentWatch.sleep}</dd>
+`;
+
+const productSpecsExtra = document.querySelector(".product-specs-extra");
+productSpecsExtra.innerHTML = `
+    <dt>Batteri</dt>
+    <dd>${currentWatch.battery}</dd>
+
+    <dt><Vandafvisning</dt>
+    <dd>${currentWatch.waterproof}</dd>
+
+    <dt>Bluetooth</dt>
+    <dd>${currentWatch.bluetooth}</dd>
+
+    <dt>Materiale</dt>
+    <dd>${currentWatch.material}</dd>
+`;
