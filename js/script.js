@@ -141,3 +141,40 @@ for (let i = 0; i < colorButtons.length; i++) {
         }
         }
     );
+
+    // FINDER FEATURE-KORTENE //
+    const cards = document.querySelectorAll(".feature-card");
+
+    //Finder pilene//
+    const nextButton = document.querySelector(".arrow-right");
+    const prevButton = document.querySelector(".arrow-left");
+
+    let currentIndex = 0;
+
+    function showCard(currentIndex) {
+
+  cards.forEach((card) => {
+    card.classList.remove("active");
+  });
+
+  cards[currentIndex].classList.add("active");
+}
+
+nextButton.addEventListener("click", function() {
+  currentIndex++;
+  if(currentIndex === cards.length){
+    currentIndex = 0;
+    }
+
+    showCard(currentIndex);
+});
+
+prevButton.addEventListener("click", function() {
+  currentIndex--;
+  if(currentIndex === cards.length){
+    currentIndex = 0;
+    }
+
+    showCard(currentIndex);
+});
+
