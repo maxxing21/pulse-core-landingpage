@@ -272,6 +272,8 @@ font-size: 1.1rem;
   top: 80px;
 }
 
+ /* Produktsektion */
+
 .product {
   display: flex;
   align-items: flex-start;
@@ -290,10 +292,21 @@ font-size: 1.1rem;
   top: -1500px;
 }
 
-.product-slide{
-  flex-shrink: 0;
-  object-fit:cover;
+.watch-gallery {
+  display: none;
+  gap: 4px;
 }
+
+.watch-gallery.active {
+  display: flex;
+}
+
+.watch-gallery img {
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* PRODUKTINFORMATION */
 
 .product-info {
   display: flex;
@@ -342,6 +355,7 @@ font-size: 1.1rem;
     display: none;
 }
 
+/* Toogle Knap */
 .product-specs-toggle {
     width: 56px;
     height: 24px;
@@ -368,14 +382,14 @@ font-size: 1.1rem;
 }
 
 .color-buttons {
-  display: flex;
+  display: flex-end;
   align-items: center;
   margin-top: 24px;
   justify-content: center;
   gap: 18px;
 }
 
-.color-btn-black-active {
+.color-btn-black {
   width: 96px;
   height: 85px;
   border-radius: 16px;
