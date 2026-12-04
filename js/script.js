@@ -5,6 +5,7 @@ console.log("javascript.js is connected");
 const watches = [
     {
         name:"Graphite Black",
+        folder: "graphite-black",
         price:"1.299 kr.",
         motivation:"Daglige mål dag for dag og kan opsummeres som ugentlig overblik over proces",
         heartrate:"Pulszoner under hård træning",
@@ -17,6 +18,7 @@ const watches = [
 
     {
         name:"Forest Green",
+        folder:"forest-green",
         price:"1.299 kr.",
         motivation:"Ugentlig mål og udfordringer for at vedligeholde motivationen",
         heartrate:"Fokus på puls under løft, omgange og pauser",
@@ -29,6 +31,7 @@ const watches = [
 
     {
         name:"Titanium Grey",
+        folder:"titanium-grey",
         price:"1.299 kr.",
         motivation:"Fokus på daglige vaner, reminders til søvn, og reminder til daglig aktivitet",
         heartrate:"Hvilepuls, og nok restitution til næste træning",
@@ -43,11 +46,32 @@ const watches = [
 //Finder HTML-elementerne//
 const currentWatch = watches[0];
 
+for (let i = 0; i < colorButtons.length; i++) {
+    colorButtons[i].addEventListener("click", function() {
+        const watchIndex = Number(colorButtons[i].dataset.watch);
+        const selectedWatch = watches[watchIndex];
+
+        updateProduct(selectedWatch);
+    });
+}
+
+function updateGallery(watch) {
+    for (let i = 0; i < productSlides.length; i++) {
+        productSlides[i].src = `img/${i + 1}-${watch.folder}.png`;
+    }
+}
+
+updateProduct(selectedWatch);
+
+function updateProduct(watch) {
+    updateGallery(watch);
+
+    productTitle.innerHTML = watch.name;
+    productPrice.innerHTML = watch.price;
+}
+
 const productTitle = document.querySelector(".product-title");
 const productPrice = document.querySelector(".product-price");
-
-productTitle.innerHTML = currentWatch.name;
-productPrice.innerHTML = currentWatch.price;
 
 console.log(productTitle);
 console.log(productPrice);
@@ -70,7 +94,7 @@ productSpecsExtra.innerHTML = `
     <dt>Batteri</dt>
     <dd>${currentWatch.battery}</dd>
 
-    <dt><Vandafvisning</dt>
+    <dt>Vandafvisning</dt>
     <dd>${currentWatch.waterproof}</dd>
 
     <dt>Bluetooth</dt>
