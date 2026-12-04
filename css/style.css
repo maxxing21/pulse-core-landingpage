@@ -121,7 +121,6 @@ font-size: 1.1rem;
 
 
 
-
 .features{
   position: relative;
   max-width: 1200px;
@@ -129,20 +128,17 @@ font-size: 1.1rem;
   margin-top:  200px;
   padding: 40px 20px;
   border-radius: 20px;
-
   background: url('../img/cykel.png') center/cover no-repeat;
-  
   display: flex;
   justify-content: center;
 }
 
 .feature-card{
-  max-width: 460px;
+  max-width: 728px;
   padding: 24px;
   color:#ffffff;
   border-radius: 20px;
-
-  display:flex;
+  display: none;
   flex-direction: column;
   gap: 12px;
   background: rgba(255, 255, 255, 0.15);
@@ -150,6 +146,11 @@ font-size: 1.1rem;
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 24px;
 }
+
+.feature-card.active{
+  display: flex;
+}
+
 
 .feature-card h2{
   font-size: 32px;
@@ -161,8 +162,12 @@ font-size: 1.1rem;
 }
 
 .chart{
-  width: 100%;
+  display: block;
+  width: 443px;
+  max-width: 100%;
+  height: auto;
   border-radius: 20px;
+  margin: 0 auto;
 }
 
 .btn{
@@ -199,7 +204,7 @@ font-size: 1.1rem;
 
 
 
-/* Her positoneres feuture-cards på skærmen så de ligger som i Figma*/
+/* Her positoneres cards på skærmen så de ligger som i Figma*/
 .showcase {
   position: relative;
   aspect-ratio: 16 / 9;
