@@ -2,6 +2,7 @@
 
 console.log("javascript.js is connected");
 
+// Propdukt array-listen //
 const watches = [
     {
         name:"Graphite Black",
@@ -43,73 +44,103 @@ const watches = [
     },
 ];
 
-//Finder HTML-elementerne//
-const currentWatch = watches[0];
+//FINDER HTML-ELEMENTERNE//
 
-for (let i = 0; i < colorButtons.length; i++) {
-    colorButtons[i].addEventListener("click", function() {
-        const watchIndex = Number(colorButtons[i].dataset.watch);
-        const selectedWatch = watches[watchIndex];
+    // Knapperne med farver //
+    const colorButtons = document.querySelectorAll(".color-btn");
 
-        updateProduct(selectedWatch);
-    });
-}
+    //Knapperne med farver//
+    const productSlides = document.querySelectorAll(".product-slide");
 
+    // Produktinformation //
+    const productTitle = document.querySelector(".product-title");
+    const productPrice = document.querySelector(".product-price");
+
+    // Specifikationer //
+    const productSpecs = document.querySelector(".product-specs");
+    const productSpecsExtra = document.querySelector(".product-specs-extra");
+
+    // Toggle-knap //
+    const specsToggle = document.querySelector(".product-specs-toggle");
+
+
+// UPDATER PRODUKTBILLEDERNE //
 function updateGallery(watch) {
     for (let i = 0; i < productSlides.length; i++) {
         productSlides[i].src = `img/${i + 1}-${watch.folder}.png`;
     }
 }
 
-updateProduct(selectedWatch);
 
+// OPDATER PRODUKTSPECIFIKATIONERNE//
+
+    // De 3 første specifikationer //
+    productSpecs.innerHTML = `
+        <dt>Motivation</dt>
+        <dd>${currentWatch.motivation}</dd>
+
+        <dt>Puls</dt>
+        <dd>${currentWatch.heartrate}</dd>
+
+        <dt>Søvnkvalitet</dt>
+        <dd>${currentWatch.sleep}</dd>
+    `;
+
+    // De 4 sidste specifikationer //
+    productSpecsExtra.innerHTML = `
+        <dt>Batteri</dt>
+        <dd>${currentWatch.battery}</dd>
+
+        <dt>Vandafvisning</dt>
+        <dd>${currentWatch.waterproof}</dd>
+
+        <dt>Bluetooth</dt>
+        <dd>${currentWatch.bluetooth}</dd>
+
+        <dt>Materiale</dt>
+        <dd>${currentWatch.material}</dd>
+    `;
+
+
+// OPDATER PRODUKTSIDEN //
 function updateProduct(watch) {
-    updateGallery(watch);
 
+    // Opdater billeder //
+     updateGallery(watch);
+
+    // Opdater titel og pris //
     productTitle.innerHTML = watch.name;
     productPrice.innerHTML = watch.price;
+
+    // Opdater specifikationer //
+    updateSpecs(watch);
 }
 
-const productTitle = document.querySelector(".product-title");
-const productPrice = document.querySelector(".product-price");
 
-console.log(productTitle);
-console.log(productPrice);
-console.log(currentWatch);
+// VIS STANDARDPRIODUKTET //
 
-const productSpecs = document.querySelector(".product-specs");
-productSpecs.innerHTML = `
-    <dt>Motivation</dt>
-    <dd>${currentWatch.motivation}</dd>
-
-    <dt>Puls</dt>
-    <dd>${currentWatch.heartrate}</dd>
-
-    <dt>Søvnkvalitet</dt>
-    <dd>${currentWatch.sleep}</dd>
-`;
-
-const productSpecsExtra = document.querySelector(".product-specs-extra");
-productSpecsExtra.innerHTML = `
-    <dt>Batteri</dt>
-    <dd>${currentWatch.battery}</dd>
-
-    <dt>Vandafvisning</dt>
-    <dd>${currentWatch.waterproof}</dd>
-
-    <dt>Bluetooth</dt>
-    <dd>${currentWatch.bluetooth}</dd>
-
-    <dt>Materiale</dt>
-    <dd>${currentWatch.material}</dd>
-`;
+const currentWatch = watches[0];
+updateProduct(currentWatch);
 
 
-const specsToggle = document.querySelector(".product-specs-toggle");
-specsToggle.addEventListener("click", function() {
-    if (productSpecsExtra.hidden === true){
-        productSpecsExtra.hidden = false;
-    } else {
-        productSpecsExtra.hidden = true;
+// LAVER EVENTS FOR KNAPPER OG CLICKS //
+
+for (let i = 0; i < colorButtons.length; i++) {
+
+    colorButtons[i].addEventListener("click", function() {
+        const watchIndex = Number(colorButtons[i].dataset.watch);
+        const selectedWatch = watches[watchIndex];
+
+        updateProduct(currentWatch);
     }
-});
+    );
+}
+    // Event for Toggle og ekstra specifikaitoner //
+        specsToggle.addEventListener("click", function() {
+        if (productSpecsExtra.hidden === true){
+            productSpecsExtra.hidden = false;
+        } else {
+            productSpecsExtra.hidden = true;
+        }
+        }
+    );
