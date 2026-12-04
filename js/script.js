@@ -63,8 +63,11 @@ const watches = [
     // Toggle-knap //
     const specsToggle = document.querySelector(".product-specs-toggle");
 
+    // VIS STANDARDPRIODUKTET //
+const currentWatch = watches[0];
+updateProduct(currentWatch);
 
-// UPDATER PRODUKTBILLEDERNE //
+// OPDATER PRODUKTBILLEDERNE //
 function updateGallery(watch) {
     for (let i = 0; i < productSlides.length; i++) {
         productSlides[i].src = `img/${i + 1}-${watch.folder}.png`;
@@ -72,7 +75,15 @@ function updateGallery(watch) {
 }
 
 
-// OPDATER PRODUKTSPECIFIKATIONERNE//
+// OPDATER PRODUKTSIDEN //
+function updateProduct(watch) {
+
+    // Opdater billeder //
+     updateGallery(watch);
+
+    // Opdater titel og pris //
+    productTitle.innerHTML = watch.name;
+    productPrice.innerHTML = watch.price;
 
     // De 3 første specifikationer //
     productSpecs.innerHTML = `
@@ -100,27 +111,9 @@ function updateGallery(watch) {
         <dt>Materiale</dt>
         <dd>${currentWatch.material}</dd>
     `;
-
-
-// OPDATER PRODUKTSIDEN //
-function updateProduct(watch) {
-
-    // Opdater billeder //
-     updateGallery(watch);
-
-    // Opdater titel og pris //
-    productTitle.innerHTML = watch.name;
-    productPrice.innerHTML = watch.price;
-
-    // Opdater specifikationer //
-    updateSpecs(watch);
 }
 
-
-// VIS STANDARDPRIODUKTET //
-
-const currentWatch = watches[0];
-updateProduct(currentWatch);
+    
 
 
 // LAVER EVENTS FOR KNAPPER OG CLICKS //
@@ -130,8 +123,7 @@ for (let i = 0; i < colorButtons.length; i++) {
     colorButtons[i].addEventListener("click", function() {
         const watchIndex = Number(colorButtons[i].dataset.watch);
         const selectedWatch = watches[watchIndex];
-
-        updateProduct(currentWatch);
+        console.log("Valgt ur:", selectedWatch);
     }
     );
 }
