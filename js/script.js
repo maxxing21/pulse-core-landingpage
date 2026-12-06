@@ -170,9 +170,8 @@ nextButton.addEventListener("click", function() {
 
 prevButton.addEventListener("click", function() {
   currentIndex--;
-  if(currentIndex === cards.length){
-    currentIndex = 0;
-    }
-    showCard(currentIndex);
+  if (currentIndex < 0) {
+    currentIndex = cards.length - 1;
+  }
+  showCard(currentIndex);
 });
-
