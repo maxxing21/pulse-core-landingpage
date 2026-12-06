@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PULSE Core</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/x-icon" href="img/logo-icon.png">
+    <link href="https://db.onlinewebfonts.com/c/bcf863a2d0e43d0a7d99cd7b5bdcedd5?family=Hiragino+Sans+GB+W05+W4" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/logo-icon.svg">
 </head>
 
 <body>
 <header>
     <navbar class="navbar"> 
             <a href="#menu"><img src="img/burger-icon.svg" alt="menu">
-            <a href="#" class="logo"><img src="img/logo.svg" alt="logo" width="150"></a>
+            <a href="#home" class="logo"><img src="img/logo.svg" alt="logo" width="150"></a>
             <div class="nav-right">
                 <a href="#user"><img src="img/user-icon.svg" alt="bruger"></a>
                 <a href="#cart"><img src="img/cart-icon.svg" alt="kurv"></a>
@@ -20,12 +21,14 @@
     </navbar>
 </header>
 
+<!--HEROSEKTIONEN-->
 <main>
     <video width="100%"autoplay muted loop>
         <source src="vid/brand-video-landingpage.mp4" type="video/mp4">
     </video>
     <button class="main-cta">Sammenlign modellerne nu</button>
 
+    <!--Kunde-anmeldelser-->
     <section class="reviews">
     <article class="review">
         <div class="stars">★★★★☆</div>
@@ -65,10 +68,11 @@
 </main>
 
 
-
+<!--INTEREST-SEKTIONEN (AIDA-MODELLEN)-->
 <section class="features">
     <button class="arrow arrow-left" aria-label="Forrige"><img src="img/slide-left.svg" alt=""></button>
     
+    <!--Egenskabskort - eks. cykel og distance-->
     <div class="feature-card active">
     <h2>Din distance, tid og tempo</h2>
         <p>Se alle distancer samlet et sted på din cykel. Så ved du hvordan dit tempo følger ruten, og hvor du can blive hurtigere næste gang</p>
@@ -100,8 +104,10 @@
      <button class="arrow arrow-right" aria-label="Næste"><img src="img/slide-right.svg" alt=""></button>
     </section>
 
-
+<!--DESIRE-SEKTIONEN (AIDA-MODELLEN)-->
 <section class="showcase">
+
+    <!--Card components viser urets egenskaber - eks. balance mellem hvile og aktiv puls-->
     <article class="balance-card">
         <img src="img/balance-card.svg" alt="graf for balance">
     </article>
@@ -130,17 +136,18 @@
         <img src="img/maal-card.svg" alt="distance i løb">
     </article>
 
+    <!--Hånd og arm er i baggrunden-->
     <img class="watch" src="img/watch.png" alt="fitnessarmbånd">
 
      <img class="arm" src="img/arm.png" alt="arm">
 </section>   
 
 
-
+<!--ACTION-SEKTIONEN (AIDA-MODELLEN)-->
 <section class="product">
-
 <div class="product-gallery">
 
+    <!--Alle tre gallerier til de tre ure ligger i HTML-->
         <div class="slideshow-container">
             <div class="watch-gallery active" id="graphite-black">
                 <img src="img/1-graphite-black.png">
@@ -181,12 +188,14 @@
 
     </div>
 
+    <!--Produktspecifikationerne-->
     <div class ="product-info">
          <h1 class="product-title"></h1>
          <h2 class="product-price"></h2>
         
          <div class="product-specs-box">
             <div class="product-specs-wrapper">
+
             <!--De første 3 egenskaber i Array-listen-->
              <dl class="product-specs"></dl>
 
@@ -204,7 +213,7 @@
 
 </section>
 
-
+<!--FOOTER-->
 <footer id="footer">
     <h3 class="tilmeld">TILMELD DIG NYHEDER</h3>
 
@@ -218,6 +227,7 @@
    <p class="newsletter-note">Nye medlemmer får gratis fragt</p>
    <p class="copyright">© 2026 PULSE Athletics. All right reserved.</p>
 
+   <!--Vilkår og infor om virksomheden-->
     <section class="footer-action">
         <button class="footer-button">FAQ</button>  
         <button class="footer-button">Om os</button> 
@@ -227,6 +237,7 @@
         <button class="footer-button">Sikkerhed</button>  
         <button class="footer-button">Job og karriere</button>  
 
+        <!--Sociale medier - link-->
         <div class="social-media-icons">
             <img src="img/tiktok.svg" alt="TikTok" width="24">
             <img src="img/youtube.svg" alt="Youtube" width="24">

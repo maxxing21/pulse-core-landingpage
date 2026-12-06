@@ -165,7 +165,6 @@ nextButton.addEventListener("click", function() {
   if(currentIndex === cards.length){
     currentIndex = 0;
     }
-
     showCard(currentIndex);
 });
 
@@ -174,7 +173,6 @@ prevButton.addEventListener("click", function() {
   if(currentIndex === cards.length){
     currentIndex = 0;
     }
-
     showCard(currentIndex);
 });
 
