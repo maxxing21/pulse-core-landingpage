@@ -51,7 +51,7 @@ i navbaren på en linje og med afstand mellem dem*/
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border-radius: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1px solid #7A7A7A;
   border-radius:16px
 }
   .navbar a{
@@ -81,7 +81,6 @@ i navbaren på en linje og med afstand mellem dem*/
     gap: 10px;
     border-radius: 24px;
     background: #FFA306;
-    box-shadow: 0 3px 5.6px 0 whitesmoke;
     }
 
 
@@ -99,9 +98,9 @@ i navbaren på en linje og med afstand mellem dem*/
   padding: 12px;
 
   /* glas-effekten */
-  background: rgba(255, 255, 255, 0.12);
+  background: #FFFFFF26;
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid #5F666B;
   border-radius: 24px;
 }
 
@@ -109,11 +108,11 @@ i navbaren på en linje og med afstand mellem dem*/
   display: flex;
   flex-direction: column;
   gap: 8px;
-  background: rgba(255, 255, 255, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #FFFFFF26;
+  border: 1px solid #7A7A7A;
   border-radius: 16px;
   padding: 14px;
-  color: #fff;
+  color: #ffffff;
   font-size: 12px;
 }
 
@@ -123,6 +122,7 @@ font-size: 1.1rem;
 .author { font-weight: 900; font-size: 12px; }
 
 
+/* INTEREST-SEKTIONEN*/
 
 .features{
   position: relative;
@@ -144,21 +144,22 @@ font-size: 1.1rem;
   display: none;
   flex-direction: column;
   gap: 12px;
-  background: rgba(255, 255, 255, 0.15);
+  background: #FFFFFF26;
   backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid #7A7A7A;
   border-radius: 24px;
 }
+
+/*SKJULER ALLE ANDRE END ACTIVE VED AT BRUGE DISPLAY: NONE*/
 
 .feature-card.active{
   display: flex;
 }
 
-
 .feature-card h2{
   margin: 0 32px 0 32px;
   font-size: 32px;
-  font-weight: 550;
+  font-weight: 700;
 }
 .feature-card p{
   margin: 0 32px 0 32px;
@@ -197,7 +198,7 @@ font-size: 1.1rem;
   transform: translateY(-50%);
   background: none;
   border: none;
-  color: #fff;
+  color: #ffffff;
   font-size: 2.5rem;
   cursor: pointer;
 }
@@ -212,7 +213,7 @@ font-size: 1.1rem;
 
 
 
-/* Her positoneres cards på skærmen så de ligger som i Figma*/
+/* DESIRE-SEKTIONEN. Her positoneres cards på skærmen så de ligger som i Figma*/
 .showcase {
   position: relative;
   aspect-ratio: 16 / 9;
@@ -285,7 +286,7 @@ font-size: 1.1rem;
   top: 80px;
 }
 
- /* Produktsektion */
+ /* ACTION-SEKTIONEN - PRODUKTSIDEN*/
 
 .product {
   display: flex;
@@ -324,7 +325,7 @@ font-size: 1.1rem;
 .product-info {
   display: flex;
   flex-direction: column;
-  color: #fff;
+  color: #ffffff;
   padding:16px;
 }
 
@@ -339,12 +340,14 @@ font-size: 1.1rem;
 }
 
 .product-specs-box {
-    background: rgba(255, 255, 255, 0.15);
+    background: #FFFFFF26;
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    border: 1px solid #7A7A7A;
     border-radius: 24px 24px 0 24px;
     padding: 16px;
 }
+
+/* PRODOCT-SPECS-WRAPPER er den der omslutter alle produktspecifikationer*/
 .product-specs-wrapper {
     display: flex;
     flex-direction: column;
@@ -374,7 +377,7 @@ font-size: 1.1rem;
     height: 24px;
     align-self:flex-end;
     cursor: pointer;
-    background: rgba(255, 255, 255, 0.15);
+    background: #FFFFFF26;
     border-radius: 0 0 16px 16px;
 }
 
@@ -427,6 +430,7 @@ font-size: 1.1rem;
   cursor: pointer;
 }
  
+/* FOOTER-SEKTIONEN */ 
 #footer {
   display: flex;
   flex-direction:column;
@@ -504,7 +508,7 @@ font-size: 1.1rem;
 }
 
 .footer-button{
-  background: #7C94A6;
+  background: #5F666B;
   color: #ffffff;
   border: none;
   border-radius: 8px;
